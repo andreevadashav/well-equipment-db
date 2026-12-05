@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:15
+    ports:
+      - "127.0.0.1:5430:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: well_equipment
+    volumes:
+      - db_vol_dwh:/var/lib/postgresql/data
+
+volumes:
+  db_vol_dwh:
