@@ -35,7 +35,7 @@ CROSS JOIN LATERAL (
     SELECT
         COUNT(*)::integer AS equipment_count,
         COUNT(*) FILTER (
-            WHERE et.code IN ('esp', 'srp')
+            WHERE et.code IN ('esp', 'rod_pump')
         )::integer AS pump_count
     FROM core.equipment_installation ei
     JOIN core.equipment e

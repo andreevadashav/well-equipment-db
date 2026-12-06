@@ -91,3 +91,23 @@ SELECT
         FROM mart.fact_well_monthly
         WHERE date_id = DATE '2025-12-01'
     ) AS mart_equipment_count;
+-- Проверка количества насосов в источнике и витрине
+SELECT
+    (
+        SELECT COUNT(*)
+        FROM core.equipment_installation i
+        JOIN core.equipment e USING (equipment_id)
+        JOIN core.equipment_model m USING (model_id)
+        JOIN core.equipment_type et USING (type_id)
+        WHERE et.code IN ('esp', 'rod_pump')
+            AND i.installed_on <= DATE '2025-12-01'
+            AND (
+                i.removed_on IS NULL
+                OR i.removed_on > DATE '2025-12-01'
+            )
+    ) AS source_pump_count,
+    (
+        SELECT SUM(pump_count)
+        FROM mart.fact_well_monthly
+        WHERE date_id = DATE '2025-12-01'
+    ) AS mart_pump_count;
