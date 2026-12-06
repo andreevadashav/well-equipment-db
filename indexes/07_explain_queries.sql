@@ -9,3 +9,7 @@ SELECT * FROM core.equipment_installation
 WHERE equipment_id = (SELECT MIN(equipment_id) FROM core.equipment_installation WHERE removed_on IS NOT NULL)
 AND removed_on IS NOT NULL
 ORDER BY installed_on DESC;
+
+EXPLAIN (ANALYZE, BUFFERS)
+SELECT * FROM core.well_operation_history
+WHERE snapshot_date >= DATE '2025-12-01' AND snapshot_date < DATE '2026-01-01';
