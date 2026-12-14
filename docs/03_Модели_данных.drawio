@@ -1,86 +1,74 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net">
   <diagram name="КМД" id="КМД">
-    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1700" pageHeight="2200">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1900" pageHeight="1600" background="#ffffff">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="field" value="Месторождение" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="650" y="80" width="260" height="85" as="geometry" />
+        <mxCell id="field" value="Месторождение" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="710.0" y="45.0" width="380" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="well" value="Скважина" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=3;fillColor=#dae8fc;" vertex="1" parent="1">
-          <mxGeometry x="650" y="410" width="260" height="85" as="geometry" />
+        <mxCell id="well" value="Скважина" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#dbe9f5;strokeWidth=5;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="735.0" y="275.0" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="equipment_type" value="Тип оборудования" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="90" y="1780" width="260" height="85" as="geometry" />
+        <mxCell id="equipment_type" value="Тип оборудования" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="380.0" y="1320.0" width="420" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="manufacturer" value="Производитель" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="650" y="1780" width="260" height="85" as="geometry" />
+        <mxCell id="manufacturer" value="Производитель" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1000.0" y="1320.0" width="420" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="equipment_model" value="Модель оборудования" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="350" y="1450" width="260" height="85" as="geometry" />
+        <mxCell id="equipment_model" value="Модель оборудования" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="1045.0" width="440" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="equipment" value="Экземпляр оборудования" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="350" y="1140" width="260" height="85" as="geometry" />
+        <mxCell id="equipment" value="Экземпляр&lt;br&gt;оборудования" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="675.0" y="795.0" width="450" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="equipment_installation" value="Установка оборудования" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="350" y="790" width="260" height="85" as="geometry" />
+        <mxCell id="equipment_installation" value="Установка&lt;br&gt;оборудования" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="675.0" y="535.0" width="450" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="well_lift" value="Конструкция лифта" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="90" y="410" width="260" height="85" as="geometry" />
+        <mxCell id="well_lift" value="Конструкция лифта" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="90.0" y="535.0" width="420" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="tubing_stage" value="Ступень НКТ" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="90" y="80" width="260" height="85" as="geometry" />
+        <mxCell id="tubing_stage" value="Ступень НКТ" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="800.0" width="350" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="well_isolation_equipment" value="Состояние разобщающего элемента" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="950" y="790" width="260" height="85" as="geometry" />
+        <mxCell id="well_isolation_equipment" value="Состояние разобщающего&lt;br&gt;элемента" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="55.0" y="1037.5" width="490" height="125" as="geometry" />
         </mxCell>
-        <mxCell id="operation_method" value="Способ эксплуатации" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="1210" y="80" width="260" height="85" as="geometry" />
+        <mxCell id="operation_method" value="Способ эксплуатации" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1275.0" y="795.0" width="450" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="well_operation_history" value="История эксплуатации" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="1210" y="410" width="260" height="85" as="geometry" />
+        <mxCell id="well_operation_history" value="История&lt;br&gt;эксплуатации" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontSize=35;fontColor=#172b40;strokeColor=#34495e;fillColor=#f3f6f9;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1275.0" y="535.0" width="450" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="e0" value="включает" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="field" target="well">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="e0" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="field" target="well">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="well" target="well_lift">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="300" y="330" /></Array></mxGeometry></mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="well_lift" target="tubing_stage">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="well" target="well_operation_history">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1500" y="330" /></Array></mxGeometry></mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="operation_method" target="well_operation_history">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="well" target="equipment_installation">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="equipment" target="equipment_installation">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="equipment_model" target="equipment">
+          <mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" edge="1" parent="1" source="equipment_type" target="equipment_model">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="590" y="1155" /></Array></mxGeometry></mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" edge="1" parent="1" source="manufacturer" target="equipment_model">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1210" y="1155" /></Array></mxGeometry></mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0;exitY=0.32;entryX=0;entryY=0.5;" edge="1" parent="1" source="well" target="well_isolation_equipment">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="45" y="310" /><mxPoint x="45" y="1100" /></Array></mxGeometry></mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;strokeColor=#34495e;strokeWidth=3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="equipment_installation" target="well_isolation_equipment">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="570" y="590" /><mxPoint x="570" y="1100" /></Array></mxGeometry></mxCell>
+        <mxCell id="note" value="XOR: пакер → установка; цементный мост → скважина. Ровно одна ссылка." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=23;fontColor=#34495e;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1450" width="1650" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e1" value="имеет версии" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="well" target="well_lift">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e2" value="содержит" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="well_lift" target="tubing_stage">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e3" value="имеет историю" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="well" target="well_operation_history">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e4" value="характеризует" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="operation_method" target="well_operation_history">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e5" value="имеет установки" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="well" target="equipment_installation">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e6" value="участвует в" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="equipment" target="equipment_installation">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e7" value="определяет модель" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="equipment_model" target="equipment">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e8" value="классифицирует" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="equipment_type" target="equipment_model">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e9" value="выпускает" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="manufacturer" target="equipment_model">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e10" value="цементный мост (XOR)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="well" target="well_isolation_equipment">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e11" value="пакер (XOR)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;startArrow=none;endArrow=none;" edge="1" parent="1" source="equipment_installation" target="well_isolation_equipment">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="note" value="XOR: пакер → установка; цементный мост → скважина. Ровно одна ссылка." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="850" y="1450" width="650" height="160" as="geometry" />
-        </mxCell>
-      </root>
+      <mxCell id="e0_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e0"><mxGeometry x="0" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e0_label" value="включает" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e0"><mxGeometry x="0" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e1_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e1"><mxGeometry x="0.55" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e1_label" value="имеет версии" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e1"><mxGeometry x="0.55" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e2_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e2"><mxGeometry x="0" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e2_label" value="содержит" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e2"><mxGeometry x="0" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e3_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e3"><mxGeometry x="0.55" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e3_label" value="имеет историю" style="text;html=1;align=right;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e3"><mxGeometry x="0.55" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="-320" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e4_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e4"><mxGeometry x="0" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e4_label" value="характеризует" style="text;html=1;align=right;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e4"><mxGeometry x="0" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="-320" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e5_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e5"><mxGeometry x="0" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e5_label" value="имеет установки" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e5"><mxGeometry x="0" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e6_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e6"><mxGeometry x="0" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e6_label" value="участвует в" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e6"><mxGeometry x="0" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e7_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e7"><mxGeometry x="0" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e7_label" value="определяет модель" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e7"><mxGeometry x="0" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e8_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e8"><mxGeometry x="-0.35" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e8_label" value="классифицирует" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e8"><mxGeometry x="-0.35" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e9_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e9"><mxGeometry x="-0.35" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e9_label" value="выпускает" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e9"><mxGeometry x="-0.35" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e10_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e10"><mxGeometry x="0.55" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e10_label" value="цементный мост (XOR)" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e10"><mxGeometry x="0.55" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="16" y="-19" as="offset" /></mxGeometry></mxCell><mxCell id="e11_circle" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#34495e;strokeWidth=3;resizable=0;" vertex="1" connectable="0" parent="e11"><mxGeometry x="0.55" y="0" width="18" height="18" relative="1" as="geometry"><mxPoint x="-9" y="-9" as="offset" /></mxGeometry></mxCell><mxCell id="e11_label" value="пакер (XOR)" style="text;html=1;align=right;verticalAlign=middle;fontSize=24;fontColor=#34495e;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;" vertex="1" connectable="0" parent="e11"><mxGeometry x="0.55" y="0" width="310" height="38" relative="1" as="geometry"><mxPoint x="-320" y="-19" as="offset" /></mxGeometry></mxCell></root>
     </mxGraphModel>
   </diagram>
   <diagram name="ЛМД" id="ЛМД">
