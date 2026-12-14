@@ -13,3 +13,6 @@ ORDER BY installed_on DESC;
 EXPLAIN (ANALYZE, BUFFERS)
 SELECT * FROM core.well_operation_history
 WHERE snapshot_date >= DATE '2025-12-01' AND snapshot_date < DATE '2026-01-01';
+
+EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM core.equipment WHERE serial_no = 'SN-EQ-1000-0-gaslift_valve';
+EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM core.equipment WHERE inventory_no LIKE '%997-3%';
